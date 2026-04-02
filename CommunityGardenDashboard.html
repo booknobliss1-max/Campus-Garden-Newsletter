@@ -1,0 +1,321 @@
+<style>
+  :root {
+    --ink: #243024;
+    --cream: #faf5ec;
+    --page: #fffdf8;
+    --accent: #7b9c5b;
+    --accent-soft: #e3f0d9;
+    --accent-rose: #f7dde3;
+    --accent-gold: #f6e2a4;
+    --accent-sky: #ddebf8;
+    --radius: 18px;
+  }
+
+  .garden-mag {
+    font-family: "Georgia", "Iowan Old Style", "Times New Roman", serif;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 1.8rem 1.4rem 2.4rem;
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  .gm-cover {
+    background: linear-gradient(135deg, #2f5d3a, #7b9c5b);
+    color: #fff;
+    border-radius: 26px;
+    padding: 1.8rem 2rem;
+    margin-bottom: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .gm-cover-title {
+    font-size: 2.1rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .gm-cover-sub {
+    font-size: 0.95rem;
+    opacity: 0.9;
+  }
+
+  .gm-cover-date {
+    margin-left: auto;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .gm-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+    gap: 1.4rem;
+  }
+
+  @media (max-width: 720px) {
+    .gm-grid {
+      grid-template-columns: 1fr;
+    }
+    .gm-cover {
+      padding: 1.4rem 1.3rem;
+    }
+  }
+
+  .gm-article {
+    background: var(--page);
+    border-radius: var(--radius);
+    padding: 1.4rem 1.5rem;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.04);
+    border: 1px solid rgba(0,0,0,0.04);
+    margin-bottom: 1.2rem;
+  }
+
+  .gm-article-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .gm-article h2 {
+    font-size: 1.25rem;
+    margin: 0;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+
+  .gm-kicker {
+    font-size: 0.75rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #777;
+  }
+
+  .gm-lede {
+    font-size: 0.98rem;
+    line-height: 1.6;
+    margin-top: 0.4rem;
+  }
+
+  .gm-pill {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    background: rgba(255,255,255,0.7);
+    color: #2f5d3a;
+  }
+
+  .gm-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+  }
+
+  .gm-meta-label {
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.72rem;
+    color: #666;
+  }
+
+  .gm-list {
+    margin: 0.6rem 0 0;
+    padding-left: 1.1rem;
+    font-size: 0.95rem;
+  }
+
+  .gm-list li + li {
+    margin-top: 0.2rem;
+  }
+
+  .gm-highlight {
+    background: var(--accent-soft);
+  }
+
+  .gm-highlight-rose {
+    background: var(--accent-rose);
+  }
+
+  .gm-highlight-gold {
+    background: var(--accent-gold);
+  }
+
+  .gm-highlight-sky {
+    background: var(--accent-sky);
+  }
+
+  .gm-sidebar-title {
+    font-size: 0.9rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #555;
+    margin-bottom: 0.4rem;
+  }
+
+  .gm-timeline-list {
+    list-style: none;
+    padding: 0;
+    margin: 0.4rem 0 0;
+    font-size: 0.9rem;
+  }
+
+  .gm-timeline-list li + li {
+    margin-top: 0.3rem;
+  }
+
+  .gm-timeline-date {
+    font-weight: 600;
+  }
+</style>
+
+<section class="garden-mag">
+
+  <!-- COVER -->
+  <header class="gm-cover">
+    <div class="gm-cover-title">Campus Garden Weekly</div>
+    <div class="gm-cover-sub">Harvest notes, bed repairs, and stories from the student pantry garden.</div>
+    <div class="gm-cover-date">April 1–3, 2026</div>
+  </header>
+
+  <div class="gm-grid">
+
+    <!-- MAIN COLUMN -->
+    <main>
+
+      <!-- SNAPSHOT FEATURE -->
+      <article class="gm-article gm-highlight">
+        <div class="gm-article-header">
+          <h2>📅 This Week in the Garden</h2>
+          <span class="gm-pill">Feature</span>
+        </div>
+        <p class="gm-lede">
+          Sandy, Tiffany, Laurel and Erin harvested <strong>1.5 lbs</strong> for the student pantry as spring growth
+          picks up. UNT Health’s carpenter refreshed multiple aging beds, and Spring Planting Day brought a strong
+          turnout with all starts in the ground. New TAFB vegetable starts arrive April 3 around 11 AM, with
+          sunflowers and tarragon waiting for gardeners to claim and plant. Aphids are being kept in check with
+          water spray and ladybugs.
+        </p>
+      </article>
+
+      <!-- HARVEST -->
+      <article class="gm-article">
+        <div class="gm-article-header">
+          <h2>🌿 Harvest Notes</h2>
+          <span class="gm-kicker">Student Pantry • Weekly Harvest</span>
+        </div>
+        <div class="gm-meta-row">
+          <div>
+            <div class="gm-meta-label">Total</div>
+            <div>1.5 lbs</div>
+          </div>
+          <div>
+            <div class="gm-meta-label">Volunteer Harvest</div>
+            <div>Wednesdays · 8:15 AM</div>
+          </div>
+        </div>
+        <ul class="gm-list">
+          <li><strong>Crops:</strong> herbs, chives, parsley, sage, rosemary, Swiss chard, green leaf lettuce head, collards</li>
+        </ul>
+      </article>
+
+      <!-- BED REPAIRS -->
+      <article class="gm-article gm-highlight-sky">
+        <div class="gm-article-header">
+          <h2>🛠️ Beds & Infrastructure</h2>
+          <span class="gm-kicker">Care & Repair</span>
+        </div>
+        <p class="gm-lede">
+          Jack, UNT Health’s carpenter, made the rounds through the garden this week, tightening up aging frames and
+          shoring up soil boundaries. Erin reports that the refreshed plots “look great,” giving spring plantings a
+          stronger start.
+        </p>
+        <ul class="gm-list">
+          <li><strong>Repaired beds:</strong> 17, 20, 22, 27, 32, 31, 28, 23, 19, 10</li>
+        </ul>
+      </article>
+
+      <!-- PLANTING & STARTS -->
+      <article class="gm-article gm-highlight-gold">
+        <div class="gm-article-header">
+          <h2>🌱 Planting & Starts</h2>
+          <span class="gm-kicker">Spring Planting Day</span>
+        </div>
+        <p class="gm-lede">
+          Spring Planting Day drew about twenty gardeners, and every vegetable and herb start found a home. The next
+          wave of plants arrives from TAFB on April 3, adding more variety for shared beds and individual plots.
+        </p>
+        <ul class="gm-list">
+          <li><strong>New TAFB starts arriving:</strong> April 3</li>
+          <li><strong>Includes:</strong> corn, cucumbers, beans, herbs, and more</li>
+          <li><strong>Pickup:</strong> 9 AM (south side of Fort Worth)</li>
+          <li><strong>Expected arrival at garden:</strong> ~11 AM</li>
+        </ul>
+      </article>
+
+      <!-- SUNFLOWERS & TARRAGON -->
+      <article class="gm-article gm-highlight-rose">
+        <div class="gm-article-header">
+          <h2>🌻 Sunflowers & Tarragon</h2>
+          <span class="gm-kicker">Plot Extras</span>
+        </div>
+        <ul class="gm-list">
+          <li>One sunflower is welcome in each plot as a cheerful marker.</li>
+          <li>Extra sunflowers from Erin’s plot (#30) are set out on the picnic table.</li>
+          <li>More sunflower starts are expected next week.</li>
+          <li>Tarragon starts are available in a jar—gardeners are invited to plant them in beds or take them home.</li>
+        </ul>
+      </article>
+
+      <!-- PESTS -->
+      <article class="gm-article">
+        <div class="gm-article-header">
+          <h2>🐞 Garden Health & Pests</h2>
+          <span class="gm-kicker">Aphids & Allies</span>
+        </div>
+        <p class="gm-lede">
+          Aphids are present but manageable. Direct water spray continues to be effective, and ladybugs moved onto
+          infested plants are helping keep populations in check.
+        </p>
+        <ul class="gm-list">
+          <li><strong>Issue:</strong> Aphids on select plants</li>
+          <li><strong>Response:</strong> Water spray + ladybugs relocated to affected areas</li>
+        </ul>
+      </article>
+
+    </main>
+
+    <!-- SIDEBAR COLUMN -->
+    <aside>
+
+      <!-- REMINDERS -->
+      <article class="gm-article">
+        <div class="gm-sidebar-title">This Week’s Reminders</div>
+        <ul class="gm-list">
+          <li><strong>Wednesday Harvest:</strong> 8:15 AM</li>
+          <li><strong>TAFB Starts Delivery:</strong> April 3 · ~11 AM at the garden</li>
+          <li><strong>Sunflowers:</strong> More starts coming next week</li>
+        </ul>
+      </article>
+
+      <!-- TIMELINE -->
+      <article class="gm-article gm-highlight-sky">
+        <div class="gm-sidebar-title">Week at a Glance</div>
+        <ul class="gm-timeline-list">
+          <li><span class="gm-timeline-date">April 1:</span> 1.5 lbs harvested for the student pantry; bed repair updates.</li>
+          <li><span class="gm-timeline-date">April 3:</span> New TAFB starts arrive; aphid control progress continues.</li>
+        </ul>
+      </article>
+
+    </aside>
+
+  </div>
+</section>

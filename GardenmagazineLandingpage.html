@@ -1,0 +1,148 @@
+<style>
+  :root {
+    --deep-green: #2f5d3a;
+    --leaf: #7bb661;
+    --cream: #faf7ef;
+    --paper: #fffdf8;
+    --gold: #f6e7a4;
+    --radius: 26px;
+  }
+
+  body {
+    margin: 0;
+    background: var(--cream);
+    font-family: "Georgia", serif;
+    color: #2a2a2a;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, var(--deep-green), var(--leaf));
+    color: white;
+    padding: 3.4rem 2rem;
+    text-align: center;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .hero p {
+    font-size: 1.15rem;
+    margin-top: 0.8rem;
+    opacity: 0.95;
+  }
+
+  .cta {
+    display: inline-block;
+    margin-top: 1.8rem;
+    padding: 1rem 2rem;
+    background: var(--gold);
+    color: #4a3a00;
+    font-weight: bold;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 1.05rem;
+    transition: 0.2s ease;
+  }
+
+  .cta:hover {
+    background: #ffe88c;
+  }
+
+  .section {
+    max-width: 880px;
+    margin: 2.8rem auto;
+    padding: 0 1.4rem;
+  }
+
+  .intro {
+    background: var(--paper);
+    padding: 2rem 2.2rem;
+    border-radius: var(--radius);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.05);
+    border: 1px solid rgba(0,0,0,0.06);
+    text-align: center;
+  }
+
+  .intro h2 {
+    margin-top: 0;
+    font-size: 1.8rem;
+    letter-spacing: 0.03em;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.6rem;
+    margin-top: 2.4rem;
+  }
+
+  .tile {
+    background: var(--paper);
+    padding: 1.6rem 1.8rem;
+    border-radius: var(--radius);
+    border: 1px solid rgba(0,0,0,0.05);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+  }
+
+  .tile h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    color: var(--deep-green);
+  }
+
+  .footer {
+    text-align: center;
+    margin: 3.4rem 0 2rem;
+    font-size: 0.9rem;
+    opacity: 0.7;
+  }
+</style>
+
+<div class="hero">
+  <h1>Campus Garden Weekly</h1>
+  <p>Stories, harvests, and community moments — all in one beautiful digital magazine.</p>
+  <a href="CommunityGardenDashboard.html" class="cta">Enter This Week’s Edition →</a>
+</div>
+
+<section class="section">
+  <div class="intro">
+    <h2>Welcome to the Garden</h2>
+    <p>
+      Every week, our campus garden grows more than food — it grows community.  
+      Step inside to explore harvest highlights, bed care, new starts, and the small 
+      victories that make this space thrive.
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="tile">
+      <h3>🌿 Harvest Highlights</h3>
+      <p>See what the garden produced this week and how it supports our student pantry.</p>
+    </div>
+
+    <div class="tile">
+      <h3>🛠️ Bed Repairs & Care</h3>
+      <p>Follow the improvements that keep our shared space thriving.</p>
+    </div>
+
+    <div class="tile">
+      <h3>🌱 New Starts & Planting Days</h3>
+      <p>Catch the latest arrivals, planting events, and seasonal transitions.</p>
+    </div>
+
+    <div class="tile">
+      <h3>🐞 Garden Health</h3>
+      <p>Updates on pests, beneficial insects, and natural care techniques.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    Updated weekly · Powered by community hands and shared care
+  </div>
+</section>
